@@ -14,13 +14,13 @@ detained.html          Immigration Detainee Representation
 other-services.html    Injury, family, estate, criminal, business, real estate
 blog.html              Blog index
 blog-<slug>.html       One file per article
-contact.html           Contact, enquiry form and the four offices
+contact.html           Contact, inquiry form and the four offices
 404.html               Not-found page
 assets/css/brand.css   Colour, type and spacing tokens — the file to edit to re-skin
 assets/css/site.css    Layout and components
 assets/js/site.js      Language switch, mobile menu, reveals, form fallback
 assets/fonts/          Self-hosted webfonts
-assets/img/            Logo variants and the two document illustrations
+assets/img/            The firm's logo files (see BRAND.md) and two document illustrations
 BRAND.md               How the identity manual maps onto the site
 ```
 
@@ -29,10 +29,10 @@ BRAND.md               How the identity manual maps onto the site
 Everything below is marked with a `TODO(May & May)` comment in the file named.
 Search the pages for `TODO(May & May)` to find them all.
 
-1. **The enquiry form has no endpoint.** `contact.html`'s `<form>` has
+1. **The inquiry form has no endpoint.** `contact.html`'s `<form>` has
    `action="REPLACE_WITH_FORM_ENDPOINT"`. Until that is replaced, the form
    falls back to opening the visitor's email client with the answers filled
-   in, so no enquiry is lost — but it is a poor experience. Replace the
+   in, so no inquiry is lost — but it is a poor experience. Replace the
    action with a form service (Formspree, Netlify Forms, Basin) or your
    host's own handler. The fields post as `name`, `phone`, `email`,
    `preferred_language`, `matter`, `office`, `detained`, `message`.
@@ -168,6 +168,14 @@ Whichever host, serve it over HTTPS and keep `www.mayandmay-law.com` as the
 canonical hostname — that is what the `<link rel="canonical">` tags,
 `sitemap.xml` and `robots.txt` already declare. If the canonical host changes,
 search for `www.mayandmay-law.com` and update it.
+
+## Writing style
+
+The copy follows the firm's Clear and Active Legal Writing guide: active
+voice, one point per sentence, no Latin, no compound constructions, US
+spelling. Statutory terms of art (cancellation of removal, adjustment of
+status, labor certification) stay as the law names them. When you edit or add
+copy, keep to that style — and keep the Spanish twin in step.
 
 ## Checks this build passes
 

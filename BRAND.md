@@ -63,27 +63,28 @@ stacks in `brand.css`. Nothing else has to change.
 
 ## Logo
 
-`assets/img/logo-mark.svg` is the isotipo, traced from the brand asset
-supplied with the manual — real vector outlines, not a bitmap, so it stays
-sharp at any size and in print.
+The site uses the firm's own logo files, exactly as supplied. Every asset
+below is a crop, background knockout or resize of those files — nothing is
+redrawn or recolored.
 
-| File | Use |
-|---|---|
-| `logo-mark.svg` | Isotipo in burgundy, for light grounds (site header) |
-| `logo-mark-invert.svg` | Isotipo in cream, for burgundy grounds (footer) |
-| `logo-mark-crimson.svg` | Isotipo in crimson, for stone or cream grounds |
-| `logo-lockup.svg` | Full isologotipo, self-contained — email signatures, directories, print |
-| `mark-watermark.svg` | The isotipo at 3% opacity, the watermark treatment used on the business card |
-| `favicon.svg` | Isotipo reversed out of burgundy, square |
+| File | Source | Use |
+|---|---|---|
+| `logo-lockup.png` | Primary isologotipo | Site header, on light grounds |
+| `og-card.png` | Primary isologotipo on white, 1200×630 | Link previews (og:image) and the structured data |
+| `favicon-512.png`, `favicon-192.png`, `apple-touch-icon.png` | The mark, cropped from the primary lockup | Browser tab and home-screen icons |
+| `logo-mark-reverse.png` | Reverse isotipo (cream square, crimson M) | Site footer, on burgundy |
+| `social-avatar-crimson.webp`, `social-avatar-burgundy.webp` | Supplied as-is | Social profile avatars; not used on the pages |
+| `mark-watermark.svg` | The mark's geometry, traced, at 3% opacity | The hero and masthead watermark, per the business card in the manual |
 
-The header and footer wordmark is set live in HTML rather than as an image, so
-it stays crisp at every size and reflows on small screens. It reproduces the
-manual's lockup: MAY&MAY in the display face, the crimson calligraphic
-ampersand with no space either side, and LAW FIRM letterspaced beneath in
-crimson.
+One gap in the supplied set: the reverse **lockup** (white wordmark for dark
+grounds) was exported on a white canvas, so its white type cannot be
+recovered from the file. The footer therefore pairs the reverse isotipo with
+the firm name set live in the brand faces. If you can export that variant on
+a transparent or dark canvas, drop it in and the footer can carry the full
+official lockup too.
 
 The manual's four prohibitions are observed throughout: the mark is never
-recoloured outside the palette, never given a shadow or effect, never
+recolored outside the palette, never given a shadow or effect, never
 rotated, and never placed over a busy image.
 
 ## Imagery

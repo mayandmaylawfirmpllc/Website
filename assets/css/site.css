@@ -335,10 +335,15 @@ h3 { font-size: var(--fs-h3); }
   min-height: var(--header-h);
 }
 
-/* Brand lockup — the manual's isologotipo: the isotipo (traced from the
-   supplied brand asset) beside the MAY&MAY / LAW FIRM wordmark. The ampersand
-   is the crimson calligraphic one; the rest is the display face, letterspaced.
-   Nothing here recolours, rotates or adds an effect to the mark. */
+/* Header brand: the firm's isologotipo file, untouched. */
+.brand-home { display: inline-flex; align-items: center; flex: none; }
+.brand-logo { width: auto; height: 46px; }
+@media (max-width: 900px) { .brand-logo { height: 38px; } }
+@media (max-width: 480px) { .brand-logo { height: 32px; } }
+
+/* Footer brand: the reverse isotipo beside the firm name set in the brand
+   faces. The white-text reverse lockup was supplied on a white canvas, so
+   the type in it cannot be recovered as an image — see BRAND.md. */
 .brand-lockup {
   display: flex;
   align-items: center;
@@ -347,7 +352,7 @@ h3 { font-size: var(--fs-h3); }
 }
 .brand-emblem {
   width: auto;
-  height: 38px;
+  height: 44px;
   flex: none;
 }
 .brand-text { display: flex; flex-direction: column; align-items: center; }
@@ -375,7 +380,7 @@ h3 { font-size: var(--fs-h3); }
   font-weight: 600;
   line-height: 1;
   letter-spacing: .34em;
-  text-indent: .34em;      /* optical centring against the tracked-out caps */
+  text-indent: .34em;
   text-transform: uppercase;
   color: var(--c-crimson-500);
   white-space: nowrap;
@@ -383,12 +388,6 @@ h3 { font-size: var(--fs-h3); }
 .brand-lockup.is-invert .brand-name { color: var(--c-text-invert); }
 .brand-lockup.is-invert .brand-amp,
 .brand-lockup.is-invert .brand-sub { color: var(--c-crimson-200); }
-
-@media (max-width: 560px) {
-  .brand-emblem { height: 30px; }
-  .brand-name { font-size: 1.12rem; letter-spacing: .03em; }
-  .brand-sub { font-size: .54rem; letter-spacing: .26em; text-indent: .26em; }
-}
 
 .primary-nav ul {
   display: flex;
