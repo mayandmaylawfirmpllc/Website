@@ -32,25 +32,25 @@ Search the pages for `TODO(May & May)` to find them all.
 1. **The inquiry form has no endpoint.** `contact.html`'s `<form>` has
    `action="REPLACE_WITH_FORM_ENDPOINT"`, so the form falls back to opening
    the visitor's email client with the answers filled in. The firm has
-   accepted that fallback for launch (Dec 2025). To upgrade later, replace
+   accepted that fallback for launch (Dec 2026). To upgrade later, replace
    the action with a form service (Formspree, Netlify Forms, Basin) or the
    host's own handler. The fields post as `name`, `phone`, `email`,
    `preferred_language`, `matter`, `office`, `detained`, `message`.
-2. **Bill May's biography is final as written** (confirmed Dec 2025): role,
+2. **Bill May's biography is final as written** (confirmed Dec 2026): role,
    law school and undergraduate institution. If the firm later wants more,
    keep the English and Spanish paragraphs in step.
 3. **The blog is held until the attorneys review the drafts** (firm's
-   decision, Dec 2025). `blog.html` shows an "articles are in final review"
+   decision, Dec 2026). `blog.html` shows an "articles are in final review"
    notice; the three draft articles (`blog-*.html`) are no longer linked
    from anywhere and carry `<meta name="robots" content="noindex">`. To
    publish: restore the three `post-card` links on `blog.html` (they are in
-   git history — the commit that removed them is dated Dec 2025), remove
+   git history — the commit that removed them is dated Dec 2026), remove
    the noindex metas, and
    set each article's dates to the real publication day — the stored dates
    (July–August 2026) are placeholders.
 
 Nothing on the site invents a credential, a case result, or a person. The
-firm confirmed every results claim as written (Dec 2025), and each one — the
+firm confirmed every results claim as written (Dec 2026), and each one — the
 three record-band achievements, the paralegals' "300 successful cases", and
 the bond claim on `detained.html` — now carries an asterisk linking to the
 "prior results do not guarantee a similar outcome" notice (`#results-note`
@@ -65,7 +65,7 @@ on the record bands, `#prior-results` to the footer elsewhere).
    anchor (`attorneys.html#william-may`, `#bill-may`, `#andrea-ussher`,
    `#zuleyma-loggiodice`, `#maritza-paz`, `#omar-diaz`).
 5. **The AILA badge is year-stamped.** The firm confirmed membership through
-   2026 (Dec 2025). AILA's own terms require the year shown to be accurate,
+   2026 (Dec 2026). AILA's own terms require the year shown to be accurate,
    so replace or remove `badge-aila-2026.webp` when membership lapses or
    renews.
 
@@ -85,7 +85,7 @@ footer; its effective date must be updated when its substance changes.
 |---|---|---|
 | Firm number — voice, SMS and WhatsApp | (727) 269-3797 | The firm |
 | General email | info@maylaw-firm.com | The firm |
-| Miami-Dade (principal) | 2656 NW 97th Ave., Doral, FL 33172 | The firm (Dec 2025) |
+| Miami-Dade (principal) | 2656 NW 97th Ave., Doral, FL 33172 | The firm (Dec 2026) |
 | Tampa Bay (by appointment) | 1201 Sixth Ave. W., Bradenton, FL 34205 | Letterhead, ZIP corrected by the firm |
 | Indiana (by appointment) | 3815 River Crossing Pkwy., Indianapolis, IN 46240 | Letterhead |
 | Kentucky (by appointment) | 411 West Broadway, Frankfort, KY 40601 | Letterhead |
