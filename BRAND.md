@@ -75,6 +75,11 @@ redrawn or recolored.
 | `logo-mark-reverse.png` | Reverse isotipo (cream square, crimson M) | Site footer, on burgundy |
 | `social-avatar-crimson.webp`, `social-avatar-burgundy.webp` | Supplied as-is | Social profile avatars; not used on the pages |
 | `mark-watermark.svg` | The mark's geometry, traced, at 3% opacity | The hero and masthead watermark, per the business card in the manual |
+| `badge-aila-2026.webp` | Supplied as-is | AILA 2026 membership badge, home page. The year is part of the mark: replace or remove it when 2026 membership lapses |
+| `badge-mdtla.webp` | Supplied as-is | Miami-Dade Trial Lawyers Association, home page |
+| `photo-doral.webp` | Supplied photograph | Contact page, above the offices |
+| `photo-uscis-miami.webp` | Supplied photograph | Firm page, under "Where we appear" |
+| `photo-workforce.webp` | Supplied photograph | Immigration page, under the practice grid |
 
 One gap in the supplied set: the reverse **lockup** (white wordmark for dark
 grounds) was exported on a white canvas, so its white type cannot be
@@ -88,6 +93,13 @@ recolored outside the palette, never given a shadow or effect, never
 rotated, and never placed over a busy image.
 
 ## Imagery
+
+Photographs are shown through the `.photo-frame` component, which desaturates
+them and washes them with the brand burgundy — the manual's "muted,
+monochromatic tones complemented by the palette." Association badges are never
+filtered or recolored; they appear exactly as issued.
+
+### Original guidance
 
 The manual asks for photography that connotes experience, commitment,
 seriousness and humanity, in muted monochrome tones with palette accents.

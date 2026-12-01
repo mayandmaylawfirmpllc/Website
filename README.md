@@ -52,6 +52,15 @@ three achievements on the record band are stated qualitatively, as given, with
 the "prior results do not guarantee a similar outcome" notice beside them and
 in the footer of every page.
 
+4. **Individual photos and bios are coming.** Each attorney and senior
+   paralegal card carries its own anchor (`attorneys.html#william-may`,
+   `#bill-may`, `#andrea-ussher`, `#zuleyma-loggiodice`, `#maritza-paz`,
+   `#omar-diaz`), so profiles and photos can drop in without changing links.
+   Follow the manual when the photos arrive: muted, monochromatic tones.
+5. **The AILA badge is year-stamped.** `badge-aila-2026.webp` claims 2026
+   membership; AILA's own terms require the year to be accurate, so replace
+   or remove it when membership lapses or renews.
+
 ## Contact details, and where they come from
 
 | Detail | Value | Source |
