@@ -52,11 +52,13 @@ three achievements on the record band are stated qualitatively, as given, with
 the "prior results do not guarantee a similar outcome" notice beside them and
 in the footer of every page.
 
-4. **Attorney photos and fuller attorney bios are still coming.** The senior
-   paralegals are done: headshots (`assets/img/team-*.webp`) and short bios
-   from the firm's worksheets, with birthplaces as provided. The attorney
-   cards still use monograms, and every card keeps its anchor
-   (`attorneys.html#william-may`, `#bill-may`, `#andrea-ussher`,
+4. **Portraits are in for everyone.** Attorney portraits
+   (`assets/img/attorney-*.webp`) and senior-paralegal headshots
+   (`assets/img/team-*.webp`) all come from photographs the firm supplied,
+   cropped to 560×700. Bill May's source photo was small (250px wide), so
+   his was upscaled — replace `attorney-bill-may.webp` with a crop from a
+   higher-resolution original when one is available. Every card keeps its
+   anchor (`attorneys.html#william-may`, `#bill-may`, `#andrea-ussher`,
    `#zuleyma-loggiodice`, `#maritza-paz`, `#omar-diaz`).
 5. **The AILA badge is year-stamped.** `badge-aila-2026.webp` claims 2026
    membership; AILA's own terms require the year to be accurate, so replace
@@ -68,7 +70,7 @@ in the footer of every page.
 |---|---|---|
 | Firm number — voice, SMS and WhatsApp | (727) 269-3797 | The firm |
 | General email | info@maylaw-firm.com | The firm |
-| Miami-Dade (principal) | 8200 NW 41st St., Suite 470, Doral, FL 33166 | Letterhead |
+| Miami-Dade (principal) | 2656 NW 97th Ave., Doral, FL 33172 | The firm (Dec 2025) |
 | Tampa Bay (by appointment) | 1201 Sixth Ave. W., Bradenton, FL 34205 | Letterhead, ZIP corrected by the firm |
 | Indiana (by appointment) | 3815 River Crossing Pkwy., Indianapolis, IN 46240 | Letterhead |
 | Kentucky (by appointment) | 411 West Broadway, Frankfort, KY 40601 | Letterhead |
@@ -82,10 +84,14 @@ The letterhead reads 32405 for Bradenton; the firm has corrected that to
 34205, which is the code Bradenton actually uses. Worth fixing on the
 letterhead too.
 
-The identity manual's business card carries an older Doral address,
-2656 NW 97th Ave., 33172. The firm has confirmed that the letterhead's
-8200 NW 41st Street, Suite 470 is the current one, and that is what the site
-and the structured data use.
+The Doral address in use today is 2656 NW 97th Ave., 33172 (the one on the
+identity manual's business card), and that is what the site and the
+structured data carry. The letterhead's 8200 NW 41st Street, Suite 470,
+33166 is the firm's upcoming office: the Miami-Dade office cards on the
+home and contact pages show it as "Coming January 2027". When the move
+happens, swap the two — search the pages for `2656` and `8200` — and update
+the JSON-LD `streetAddress`/`postalCode`, the Google Maps `Directions`
+links, and the footers on all twelve pages.
 
 ## The WhatsApp bubble
 

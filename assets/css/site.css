@@ -754,7 +754,17 @@ h3 { font-size: var(--fs-h3); }
 .value-card p { font-size: var(--fs-small); color: var(--c-text-muted); }
 .value-card .icon { width: 34px; height: 34px; margin-bottom: var(--space-4); }
 
-/* Attorney cards — monogram, never a photograph of a person */
+/* Attorney cards — portraits supplied by the firm */
+.attorney-photo { width: 200px; max-width: 100%; }
+.attorney-photo img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  border-radius: var(--radius);
+  border: 1px solid var(--c-line);
+}
 .attorney-card {
   display: grid;
   gap: var(--space-5);
@@ -764,7 +774,7 @@ h3 { font-size: var(--fs-h3); }
   padding: clamp(1.5rem, 1rem + 1.4vw, 2.25rem);
 }
 @media (min-width: 720px) {
-  .attorney-card { grid-template-columns: 120px 1fr; align-items: start; }
+  .attorney-card { grid-template-columns: 200px 1fr; align-items: start; }
 }
 .monogram {
   display: grid;
