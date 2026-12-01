@@ -1319,3 +1319,9 @@ h3 { font-size: var(--fs-h3); }
   font-size: var(--fs-small);
   color: var(--c-text-muted);
 }
+
+/* 18. Claim footnote markers ------------------------------------------- */
+.claim-ref { font-size: .72em; letter-spacing: 0; }
+.claim-ref a { color: var(--c-accent-text); text-decoration: none; font-weight: 600; }
+.claim-ref a:hover, .claim-ref a:focus-visible { text-decoration: underline; }
+.office-hours { font-weight: 600; }

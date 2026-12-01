@@ -30,27 +30,31 @@ Everything below is marked with a `TODO(May & May)` comment in the file named.
 Search the pages for `TODO(May & May)` to find them all.
 
 1. **The inquiry form has no endpoint.** `contact.html`'s `<form>` has
-   `action="REPLACE_WITH_FORM_ENDPOINT"`. Until that is replaced, the form
-   falls back to opening the visitor's email client with the answers filled
-   in, so no inquiry is lost — but it is a poor experience. Replace the
-   action with a form service (Formspree, Netlify Forms, Basin) or your
+   `action="REPLACE_WITH_FORM_ENDPOINT"`, so the form falls back to opening
+   the visitor's email client with the answers filled in. The firm has
+   accepted that fallback for launch (Dec 2025). To upgrade later, replace
+   the action with a form service (Formspree, Netlify Forms, Basin) or the
    host's own handler. The fields post as `name`, `phone`, `email`,
    `preferred_language`, `matter`, `office`, `detained`, `message`.
-2. **Fill out Bill May's biography.** His card on `attorneys.html` currently
-   carries his role and his degrees only. Practice focus, bar admissions and
-   years in practice are all worth adding. Keep the English and Spanish
-   paragraphs in step.
-3. **Read the three blog articles before publishing them.** They are drafts,
-   written out of the practice-area copy, and they carry dates (August and
-   July 2026) that are placeholders — set them to the days you actually
-   publish. Correct anything you would put differently; they go out under the
-   firm's name. Each article also carries a notice saying it is general
-   information rather than advice, and current only as at its date.
+2. **Bill May's biography is final as written** (confirmed Dec 2025): role,
+   law school and undergraduate institution. If the firm later wants more,
+   keep the English and Spanish paragraphs in step.
+3. **The blog is held until the attorneys review the drafts** (firm's
+   decision, Dec 2025). `blog.html` shows an "articles are in final review"
+   notice; the three draft articles (`blog-*.html`) are no longer linked
+   from anywhere and carry `<meta name="robots" content="noindex">`. To
+   publish: restore the three `post-card` links on `blog.html` (they are in
+   git history — the commit that removed them is dated Dec 2025), remove
+   the noindex metas, and
+   set each article's dates to the real publication day — the stored dates
+   (July–August 2026) are placeholders.
 
 Nothing on the site invents a credential, a case result, or a person. The
-three achievements on the record band are stated qualitatively, as given, with
-the "prior results do not guarantee a similar outcome" notice beside them and
-in the footer of every page.
+firm confirmed every results claim as written (Dec 2025), and each one — the
+three record-band achievements, the paralegals' "300 successful cases", and
+the bond claim on `detained.html` — now carries an asterisk linking to the
+"prior results do not guarantee a similar outcome" notice (`#results-note`
+on the record bands, `#prior-results` to the footer elsewhere).
 
 4. **Portraits are in for everyone.** Attorney portraits
    (`assets/img/attorney-*.webp`) and senior-paralegal headshots
@@ -60,9 +64,20 @@ in the footer of every page.
    higher-resolution original when one is available. Every card keeps its
    anchor (`attorneys.html#william-may`, `#bill-may`, `#andrea-ussher`,
    `#zuleyma-loggiodice`, `#maritza-paz`, `#omar-diaz`).
-5. **The AILA badge is year-stamped.** `badge-aila-2026.webp` claims 2026
-   membership; AILA's own terms require the year to be accurate, so replace
-   or remove it when membership lapses or renews.
+5. **The AILA badge is year-stamped.** The firm confirmed membership through
+   2026 (Dec 2025). AILA's own terms require the year shown to be accurate,
+   so replace or remove `badge-aila-2026.webp` when membership lapses or
+   renews.
+
+Style note: the firm treats **Labor Certification** as a proper noun in
+English copy — keep it capitalized ("PERM Labor Certification", "Labor
+Certifications"). Spanish prose keeps ordinary casing ("certificación
+laboral") except in navigation labels. Omar Diaz's surname is written
+without an accent, at the firm's direction. Doral office hours are
+Monday–Friday 10 a.m.–6 p.m. (also in the JSON-LD
+`openingHoursSpecification` on every page); all other offices are by
+appointment only. `privacy.html` is the privacy policy, linked from every
+footer; its effective date must be updated when its substance changes.
 
 ## Contact details, and where they come from
 
