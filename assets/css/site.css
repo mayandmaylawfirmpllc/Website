@@ -1304,3 +1304,8 @@ h3 { font-size: var(--fs-h3); }
 .person-card h3 { font-size: 1.22rem; }
 .person-card .attorney-role { margin: 0 0 var(--space-2); }
 .person-card .link-arrow { margin-top: auto; }
+
+.person-card .person-bio {
+  font-size: var(--fs-small);
+  color: var(--c-text-muted);
+}

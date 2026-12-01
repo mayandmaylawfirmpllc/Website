@@ -52,12 +52,12 @@ three achievements on the record band are stated qualitatively, as given, with
 the "prior results do not guarantee a similar outcome" notice beside them and
 in the footer of every page.
 
-4. **Attorney photos and individual bios are still coming.** The senior
-   paralegals now have their headshots (`assets/img/team-*.webp`, cropped
-   from the supplied portraits). The attorney cards still use monograms, and
-   every card keeps its anchor (`attorneys.html#william-may`, `#bill-may`,
-   `#andrea-ussher`, `#zuleyma-loggiodice`, `#maritza-paz`, `#omar-diaz`),
-   so photos and bios drop in without changing links.
+4. **Attorney photos and fuller attorney bios are still coming.** The senior
+   paralegals are done: headshots (`assets/img/team-*.webp`) and short bios
+   from the firm's worksheets, with birthplaces as provided. The attorney
+   cards still use monograms, and every card keeps its anchor
+   (`attorneys.html#william-may`, `#bill-may`, `#andrea-ussher`,
+   `#zuleyma-loggiodice`, `#maritza-paz`, `#omar-diaz`).
 5. **The AILA badge is year-stamped.** `badge-aila-2026.webp` claims 2026
    membership; AILA's own terms require the year to be accurate, so replace
    or remove it when membership lapses or renews.
