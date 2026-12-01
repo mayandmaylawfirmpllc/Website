@@ -1276,3 +1276,31 @@ h3 { font-size: var(--fs-h3); }
 .badge-strip img { width: auto; }
 .badge-aila { height: clamp(120px, 10vw + 80px, 160px); }
 .badge-mdtla { height: clamp(56px, 4vw + 40px, 72px); }
+
+/* --- 17. Team cards -------------------------------------------------------
+   Headshots are the firm's own brand portraits (palette dress on a studio
+   ground), so unlike ambient photography they run unfiltered. */
+.person-card {
+  display: flex;
+  flex-direction: column;
+  background: var(--c-surface);
+  border: 1px solid var(--c-line);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow-sm);
+  overflow: hidden;
+}
+.person-card .person-photo img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+.person-card .person-body {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  flex: 1;
+  padding: var(--space-5);
+}
+.person-card h3 { font-size: 1.22rem; }
+.person-card .attorney-role { margin: 0 0 var(--space-2); }
+.person-card .link-arrow { margin-top: auto; }
