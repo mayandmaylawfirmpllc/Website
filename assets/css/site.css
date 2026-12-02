@@ -1328,8 +1328,8 @@ h3 { font-size: var(--fs-h3); }
 
 .card-wide { grid-column: 1 / -1; max-width: 720px; }
 
-/* 19. Attorney admissions ----------------------------------------------- */
-.admissions-title {
+/* 19. Attorney credential headings --------------------------------------- */
+.cred-title {
   margin: var(--space-5) 0 0;
   font-size: var(--fs-kicker);
   font-weight: 700;
@@ -1337,9 +1337,4 @@ h3 { font-size: var(--fs-h3); }
   text-transform: uppercase;
   color: var(--c-text-muted);
 }
-.credentials.admissions { margin-top: var(--space-3); }
-.credentials li.is-accent {
-  background: var(--c-burgundy-700);
-  border-color: var(--c-burgundy-700);
-  color: var(--c-cream);
-}
+.cred-title + .credentials { margin-top: var(--space-3); }
