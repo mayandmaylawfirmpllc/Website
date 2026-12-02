@@ -216,3 +216,19 @@
     }
   });
 })();
+
+/* When a link targets a closed accordion section, open it. */
+(function () {
+  function openTarget() {
+    var hash = window.location.hash;
+    if (!hash || hash.length < 2) return;
+    var el = document.getElementById(hash.slice(1));
+    if (el && el.tagName === 'DETAILS') el.setAttribute('open', '');
+  }
+  window.addEventListener('hashchange', openTarget);
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', openTarget);
+  } else {
+    openTarget();
+  }
+})();
