@@ -1,0 +1,11 @@
+BEGIN:VCARD
+VERSION:3.0
+N:May;Bill;;;
+FN:Bill May
+ORG:May & May Law Firm PLLC
+TITLE:Of Counsel
+TEL;TYPE=WORK,VOICE:+17272693797
+EMAIL;TYPE=WORK:Bmay@maylaw-firm.com
+URL:https://www.mayandmay-law.com/attorneys.html
+ADR;TYPE=WORK:;;2656 NW 97th Avenue;Doral;FL;33172;USA
+END:VCARD

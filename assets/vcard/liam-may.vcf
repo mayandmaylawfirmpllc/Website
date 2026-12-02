@@ -1,0 +1,13 @@
+BEGIN:VCARD
+VERSION:3.0
+N:May;William;Harvey;;
+FN:William "Liam" May
+NICKNAME:Liam
+ORG:May & May Law Firm PLLC
+TITLE:Partner
+TEL;TYPE=WORK,VOICE:+17272693797
+EMAIL;TYPE=WORK:Liam@maylaw-firm.com
+URL:https://www.mayandmay-law.com/attorneys.html
+ADR;TYPE=WORK:;;2656 NW 97th Avenue;Doral;FL;33172;USA
+NOTE:Immigration attorney. Consultations in English and Spanish.
+END:VCARD
