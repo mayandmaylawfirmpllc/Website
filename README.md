@@ -36,9 +36,10 @@ Search the pages for `TODO(May & May)` to find them all.
    the action with a form service (Formspree, Netlify Forms, Basin) or the
    host's own handler. The fields post as `name`, `phone`, `email`,
    `preferred_language`, `matter`, `office`, `detained`, `message`.
-2. **Bill May's biography is final as written** (confirmed Dec 2026): role,
-   law school and undergraduate institution. If the firm later wants more,
-   keep the English and Spanish paragraphs in step.
+2. **Attorney bios are as the firm directed** (Dec 2026): education chips
+   and an Admissions list on each card — Liam: The Florida Bar, EOIR, and
+   the Southern and Middle Districts of Florida; Bill: Kentucky and Indiana
+   Bars and EOIR. Any future change: keep the English and Spanish in step.
 3. **The blog is held until the attorneys review the drafts** (firm's
    decision, Dec 2026). `blog.html` shows an "articles are in final review"
    notice; the three draft articles (`blog-*.html`) are no longer linked
