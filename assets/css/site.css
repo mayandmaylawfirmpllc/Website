@@ -1348,6 +1348,7 @@ h3 { font-size: var(--fs-h3); }
   margin: var(--space-2) 0 var(--space-4);
 }
 .role-row .attorney-role { margin: 0; }
+.role-links { display: inline-flex; align-items: center; gap: .45rem; }
 .role-icon {
   display: inline-flex;
   align-items: center;
@@ -1362,11 +1363,15 @@ h3 { font-size: var(--fs-h3); }
 .role-icon svg { width: 14px; height: 14px; }
 .role-icon:hover, .role-icon:focus-visible { background: var(--c-stone-200); }
 .role-chip {
+  display: inline-flex;
+  align-items: center;
+  height: 26px;
   font-size: var(--fs-kicker);
   font-weight: 700;
   letter-spacing: .04em;
+  line-height: 1;
   text-transform: uppercase;
-  padding: .28rem .65rem;
+  padding: 0 .7rem;
   border: 1px solid var(--c-line-strong);
   border-radius: 999px;
   color: var(--c-burgundy-700);

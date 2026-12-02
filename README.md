@@ -65,12 +65,11 @@ on the record bands, `#prior-results` to the footer elsewhere).
    higher-resolution original when one is available. Every card keeps its
    anchor (`attorneys.html#william-may`, `#bill-may`, `#andrea-ussher`,
    `#zuleyma-loggiodice`, `#maritza-paz`, `#omar-diaz`).
-5. **The attorney LinkedIn icons point nowhere yet.** Each attorney card
-   has a vCard icon (working — `assets/vcard/*.vcf`, update the files when
-   direct lines or new details arrive), a LinkedIn icon whose `href="#"`
-   placeholder needs the real profile URL (marked `TODO(May & May)` in
-   `attorneys.html`), and a Bar Profile pill (Liam: Florida Bar member
-   search; Bill: Kentucky Bar public directory).
+5. **Attorney role row.** Each attorney card has a vCard icon (working —
+   `assets/vcard/*.vcf`, update the files when direct lines or new details
+   arrive) and a Bar Profile pill (Liam: Florida Bar member search; Bill:
+   Kentucky Bar public directory). A LinkedIn icon was added and then
+   removed at the firm's direction (Dec 2026).
 6. **The AILA badge is year-stamped.** The firm confirmed membership through
    2026 (Dec 2026). AILA's own terms require the year shown to be accurate,
    so replace or remove `badge-aila-2026.webp` when membership lapses or
