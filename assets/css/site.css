@@ -1379,3 +1379,6 @@ h3 { font-size: var(--fs-h3); }
   text-decoration: none;
 }
 .role-chip:hover, .role-chip:focus-visible { background: var(--c-stone-200); }
+
+/* 21. Upcoming office tile ------------------------------------------------ */
+.office-card-upcoming { border-style: dashed; }
