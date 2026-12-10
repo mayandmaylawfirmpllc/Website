@@ -1382,3 +1382,19 @@ h3 { font-size: var(--fs-h3); }
 
 /* 21. Upcoming office tile ------------------------------------------------ */
 .office-card-upcoming { border-style: dashed; }
+
+/* 22. Language switch: flags and full labels ------------------------------ */
+.lang-switch button {
+  display: inline-flex;
+  align-items: center;
+  gap: .4rem;
+  text-transform: none;
+  letter-spacing: .02em;
+}
+.lang-switch .flag {
+  width: 16px;
+  height: 11px;
+  border-radius: 2px;
+  box-shadow: 0 0 0 1px rgba(0, 0, 0, .25);
+  flex: none;
+}
